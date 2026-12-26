@@ -11,7 +11,7 @@ Desenvolvo sistemas web de ponta a ponta: do requisito com o cliente à modelage
 **Domus Control, Desenvolvedor Full Stack Pleno** · jun/2026 – atual
 SaaS multi-tenant para gestão de igrejas.
 
-- App dos membros em **React Native com Expo**, desenvolvido sozinho: arquitetura, design, versionamento e envio às lojas
+- App dos membros em **React Native com Expo**, como único desenvolvedor: arquitetura, design, versionamento e envio às lojas
 - Front-end de módulos centrais do produto, incluindo o gateway de pagamento para doações
 - Testes automatizados e CI/CD do front-end, com mais de **3.000 testes**
 - Serviços da **AWS** (S3, CloudFront, Amplify e CloudWatch), com apoio ao time de back-end nas configurações
